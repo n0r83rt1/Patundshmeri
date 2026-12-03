@@ -1,136 +1,270 @@
-/* ===== Pamja e përgjithshme ===== */
+
+/* ===== Pamja e pergjithshme ===== */
+
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f2f2f2;
-  color: #222;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
 }
 
 .wrap {
-  width: 90%;
-  max-width: 1000px;
-  margin: 0 auto;
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
 }
 
+
 /* ===== Header dhe navigimi ===== */
+
 header {
-  background-color: white;
-  border-bottom: 1px solid #ccc;
-  padding: 15px 0;
+    background-color: white;
+    border-bottom: 1px solid #ccc;
+    padding: 15px 0;
 }
 
 header .wrap {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .logo {
-  font-size: 24px;
-  font-weight: bold;
-  color: #0f5c63;
-  text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    color: #0f5c63;
+    text-decoration: none;
 }
 
 nav ul {
-  display: flex;
-  list-style: none;
+    display: flex;
+    list-style: none;
 }
 
 nav a {
-  display: block;
-  padding: 8px 14px;
-  color: #222;
-  text-decoration: none;
+    display: block;
+    padding: 8px 14px;
+    color: #222;
+    text-decoration: none;
 }
 
 nav a:hover {
-  background-color: #eee;
+    background-color: #eee;
 }
 
 nav a.active {
-  background-color: #0f5c63;
-  color: white;
+    background-color: #0f5c63;
+    color: white;
 }
 
 #menu-btn {
-  display: none;
+    display: none;
 }
 
+
 /* ===== Seksioni i faqes ===== */
+
 section {
-  padding: 40px 0;
+    padding: 40px 0;
 }
 
 h2 {
-  margin-bottom: 20px;
+    margin-bottom: 20px;
 }
+
+
+/* ===== LOGIN SECTION ===== */
+
+.login-section {
+    background-color: #f5f6f2;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+
+/* ===== Login card ===== */
+
+.login-card {
+    background-color: #ffffff;
+    max-width: 430px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+
+/* ===== Login heading ===== */
+
+.login-card h2 {
+    text-align: center;
+    color: #234c3b;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: #777777;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
 
 /* ===== Forma e hyrjes ===== */
-.form {
-  max-width: 400px;
-  background-color: white;
-  border: 1px solid #ccc;
-  padding: 25px;
+
+.login-card .form {
+    max-width: 100%;
+    background-color: transparent;
+    border: none;
+    padding: 0;
 }
 
-.form .field {
-  margin-bottom: 15px;
+.login-card .field {
+    margin-bottom: 22px;
 }
 
-label {
-  display: block;
-  margin-bottom: 5px;
+
+/* ===== Input labels ===== */
+
+.login-card .field label {
+    display: block;
+    color: #333333;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 9px;
 }
 
-input {
-  width: 100%;
-  padding: 8px;
-  border: 1px solid #aaa;
+
+/* ===== Input fields ===== */
+
+.login-card .field input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    background-color: #fafafa;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
 }
+
+.login-card .field input:focus {
+    border-color: #234c3b;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(35, 76, 59, 0.10);
+}
+
 
 /* ===== Butoni ===== */
-.btn {
-  border-radius: 80%;
-  background-color: #0f5c63;
-  color: white;
-  padding: 10px 20px;
-  border: none;
-  cursor: pointer;
+
+.login-card .btn.dark {
+    width: 100%;
+    padding: 14px;
+    margin-top: 5px;
+    background-color: #234c3b;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
 }
 
-.btn:hover {
-  background-color: #0a4248;
+.login-card .btn.dark:hover {
+    background-color: #183729;
 }
+
+
+/* ===== Teksti i regjistrimit ===== */
+
+.login-card .register-text {
+    text-align: center;
+    color: #777777;
+    font-size: 14px;
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+.login-card .register-text a {
+    color: #234c3b;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-card .register-text a:hover {
+    text-decoration: underline;
+}
+
 
 /* ===== Mesazhi (gabim ose sukses) ===== */
-.msg {
-  display: none;
-  margin-top: 12px;
-  padding: 10px;
+
+.login-card .msg {
+    display: none;
+    text-align: center;
+    margin-top: 12px;
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 6px;
 }
 
-.msg.bad {
-  display: block;
-  background-color: #f8d7da;
-  color: #721c24;
+.login-card .msg.bad {
+    display: block;
+    background-color: #f8d7da;
+    color: #721c24;
 }
 
-.msg.ok {
-  display: block;
-  background-color: #d4edda;
-  color: #155724;
+.login-card .msg.ok {
+    display: block;
+    background-color: #d4edda;
+    color: #155724;
 }
+
 
 /* ===== Footer ===== */
+
 footer {
-  background-color: #222;
-  color: white;
-  padding: 20px 0;
-  margin-top: 40px;
+    background-color: #222;
+    color: white;
+    padding: 20px 0;
+    margin-top: 10px;
+}
+
+footer .wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+/* ===== Mobile responsive ===== */
+
+@media (max-width: 600px) {
+
+    .login-section {
+        padding: 40px 15px;
+        min-height: 65vh;
+    }
+
+    .login-card {
+        padding: 28px 22px;
+    }
+
+    .login-card h2 {
+        font-size: 24px;
+    }
+
+    .login-subtitle {
+        font-size: 13px;
+    }
 }

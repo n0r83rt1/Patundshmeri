@@ -1,38 +1,105 @@
+
 <!DOCTYPE html>
 <html lang="sq">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hyr | Shtëpia Jonë</title>
-<link rel="stylesheet" href="../CSS/hyr.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hyr | Shtëpia Jonë</title>
+    <link rel="stylesheet" href="../CSS/hyr.css">
 </head>
+
 <body>
-<header><div class="wrap">
-  <a class="logo" href="index.html">BN REAL ESTATE</a>
-  <button id="menu-btn" aria-label="Hap menunë">Menu</button>
-  <nav><ul>
-    <li><a href="index.html">Ballina</a></li>
-    <li><a href="pronat.html">Pronat</a></li>
-    <li><a href="rreth-nesh.html">Rreth nesh</a></li>
-    <li><a href="hyr.html">Hyr</a></li>
-    <li><a href="regjistrohu.html">Regjistrohu</a></li>
-  </ul></nav>
-</div></header>
+
+    <!-- Header dhe navigimi -->
+    <header>
+        <div class="wrap">
+
+            <a class="logo" href="index.html">BN REAL ESTATE</a>
+
+            <button id="menu-btn" aria-label="Hap menunë">
+                Menu
+            </button>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Ballina</a></li>
+                    <li><a href="pronat.html">Pronat</a></li>
+                    <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+                    <li><a href="hyr.html">Hyr</a></li>
+                    <li><a href="regjistrohu.html">Regjistrohu</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
 
 
-<section><div class="wrap">
-  <h2>Hyr në llogari</h2>
-  <form class="form" id="form-hyrja" novalidate>
-    <div class="field"><label for="email">Email Adresa</label>
-      <input id="email" name="email" type="email" autocomplete="email" required></div>
-    <div class="field"><label for="fj">Fjalëkalimi</label>
-      <input id="fj" name="fjalekalimi" type="password" autocomplete="current-password" required></div>
-    <button class="btn dark" type="submit">Hyr</button>
-    <div id="msg" class="msg" role="alert"></div>
-    <p style="margin-top:14px">Nuk ke llogari? <a href="regjistrohu.html">Regjistrohu</a></p>
-  </form>
-</div></section>
+    <!-- Seksioni i hyrjes -->
+    <section class="login-section">
+        <div class="wrap">
 
-<footer><div class="wrap">© BN REAL ESTATE  · Projekt Universitar</div></footer>
-<script src="script.js"></script>
-</body></html>
+            <div class="login-card">
+
+                <h2>Hyr në llogari</h2>
+
+                <p class="login-subtitle">
+                    Mirë se u ktheve! Hyr në llogarinë tënde.
+                </p>
+
+                <form class="form" id="form-hyrja" novalidate>
+
+                    <div class="field">
+                        <label for="email">Email Adresa</label>
+                        <input
+                            id="email"
+                            name="email"
+                            type="email"
+                            placeholder="Shkruaj email adresën"
+                            autocomplete="email"
+                            required>
+                    </div>
+
+                    <div class="field">
+                        <label for="fj">Fjalëkalimi</label>
+                        <input
+                            id="fj"
+                            name="fjalekalimi"
+                            type="password"
+                            placeholder="Shkruaj fjalëkalimin"
+                            autocomplete="current-password"
+                            required>
+                    </div>
+
+                    <button class="btn dark" type="submit">
+                        Hyr në llogari
+                    </button>
+
+                    <div id="msg" class="msg" role="alert"></div>
+
+                    <p class="register-text">
+                        Nuk ke llogari?
+                        <a href="regjistrohu.html">Regjistrohu</a>
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="wrap">
+            © BN REAL ESTATE · Projekt Universitar
+        </div>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
