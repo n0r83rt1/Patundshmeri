@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Regjistrohu | Shtëpia Jonë</title>
+    <link rel="stylesheet" href="../CSS/regjistrohu.css">
+</head>
+
+<body>
+
+    <!-- Header dhe navigimi -->
+    <header>
+        <div class="wrap">
+
+            <a class="logo" href="index.html">BN REAL ESTATE</a>
+
+            <button id="menu-btn" aria-label="Hap menunë">
+                Menu
+            </button>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Ballina</a></li>
+                    <li><a href="pronat.html">Pronat</a></li>
+                    <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+                    <li><a href="hyr.html">Hyr</a></li>
+                    <li><a href="regjistrohu.html" class="active">Regjistrohu</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- Seksioni i regjistrimit -->
+    <section class="register-section">
+        <div class="wrap">
+
+            <div class="register-card">
+
+                <h2>Krijo llogari</h2>
+
+                <p class="register-subtitle">
+                    Regjistrohu dhe gjej pronën që të përshtatet.
+                </p>
+
+                <form class="form" id="form-regjistrimi" novalidate>
+
+                    <div class="field">
+                        <label for="emri">Emri dhe Mbiemri</label>
+                        <input
+                            id="emri"
+                            name="emri"
+                            type="text"
+                            placeholder="Shkruaj emrin dhe mbiemrin"
+                            autocomplete="name"
+                            required>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email Adresa</label>
+                        <input
+                            id="email"
+                            name="email"
+                            type="email"
+                            placeholder="Shkruaj email adresën"
+                            autocomplete="email"
+                            required>
+                    </div>
+
+                    <div class="field">
+                        <label for="fj">Fjalëkalimi</label>
+                        <input
+                            id="fj"
+                            name="fjalekalimi"
+                            type="password"
+                            placeholder="Krijo një fjalëkalim"
+                            autocomplete="new-password"
+                            required>
+                    </div>
+
+                    <div class="field">
+                        <label for="fj2">Konfirmo Fjalëkalimin</label>
+                        <input
+                            id="fj2"
+                            name="konfirmo"
+                            type="password"
+                            placeholder="Përsërit fjalëkalimin"
+                            autocomplete="new-password"
+                            required>
+                    </div>
+
+                    <button class="btn dark" type="submit">
+                        Regjistrohu
+                    </button>
+
+                    <div id="msg" class="msg" role="alert"></div>
+
+                    <p class="login-text">
+                        Ke tashmë një llogari?
+                        <a href="hyr.html">Hyr këtu</a>
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="wrap">
+            © BN REAL ESTATE · Projekt Universitar
+        </div>
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
