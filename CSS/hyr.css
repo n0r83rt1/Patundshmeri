@@ -1,0 +1,136 @@
+/* ===== Pamja e përgjithshme ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #222;
+}
+
+.wrap {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ===== Header dhe navigimi ===== */
+header {
+  background-color: white;
+  border-bottom: 1px solid #ccc;
+  padding: 15px 0;
+}
+
+header .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #0f5c63;
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 8px 14px;
+  color: #222;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #eee;
+}
+
+nav a.active {
+  background-color: #0f5c63;
+  color: white;
+}
+
+#menu-btn {
+  display: none;
+}
+
+/* ===== Seksioni i faqes ===== */
+section {
+  padding: 40px 0;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+/* ===== Forma e hyrjes ===== */
+.form {
+  max-width: 400px;
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 25px;
+}
+
+.form .field {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #aaa;
+}
+
+/* ===== Butoni ===== */
+.btn {
+  border-radius: 80%;
+  background-color: #0f5c63;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #0a4248;
+}
+
+/* ===== Mesazhi (gabim ose sukses) ===== */
+.msg {
+  display: none;
+  margin-top: 12px;
+  padding: 10px;
+}
+
+.msg.bad {
+  display: block;
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.msg.ok {
+  display: block;
+  background-color: #d4edda;
+  color: #155724;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #222;
+  color: white;
+  padding: 20px 0;
+  margin-top: 40px;
+}
