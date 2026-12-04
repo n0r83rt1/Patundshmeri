@@ -72,11 +72,12 @@ nav a.active {
 /* ===== Seksioni rreth nesh ===== */
 
 .about-section {
-    background-color: #f5f6f2;
-    min-height: 70vh;
-    display: flex;
-    align-items: center;
-    padding: 60px 20px;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 110vh;
+    padding: 225px 0;
 }
 
 
@@ -97,7 +98,7 @@ nav a.active {
     flex: 1 1 300px;
     padding: 40px;
     border-radius: 14px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+    box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.07);
 }
 
 
@@ -130,7 +131,7 @@ footer {
     background-color: #222;
     color: white;
     padding: 20px 0;
-    margin-top: 72px;
+    margin-top: auto;
 }
 
 footer .wrap {
