@@ -31,10 +31,9 @@ header .wrap {
 }
 
 .logo {
-    font-size: 24px;
-    font-weight: bold;
-    color: #0f5c63;
-    text-decoration: none;
+    width: 205px;
+    height: 65px;
+    display: block;
 }
 
 nav ul {
