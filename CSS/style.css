@@ -60,10 +60,6 @@ nav a.active {
 }
 
 
-#menu-btn {
-  display: none;
-}
-
 /* ===== Hero ===== */
 .hero {
   background-color: #0f5c63;
@@ -85,4 +81,5 @@ nav a.active {
   color: #0f5c63;
   padding: 10px 20px;
   text-decoration: none;
+  border-radius: 8px;
 }
