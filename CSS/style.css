@@ -37,20 +37,28 @@ header .wrap {
 }
 
 nav ul {
-  display: flex;
-  list-style: none;
+    display: flex;
+    list-style: none;
+    gap: 6px;
 }
 
 nav a {
-  display: block;
-  padding: 8px 14px;
-  color: #222;
-  text-decoration: none;
+    display: block;
+    padding: 8px 14px;
+    color: #222;
+    text-decoration: none;
+    border-radius: 8px;
 }
 
 nav a:hover {
-  background-color: #eee;
+    background-color: #eee;
 }
+
+nav a.active {
+    background-color: #0f5c63;
+    color: white;
+}
+
 
 #menu-btn {
   display: none;
