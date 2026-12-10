@@ -1,3 +1,5 @@
+
+/* ===== RESET ===== */
 * {
   margin: 0;
   padding: 0;
@@ -16,6 +18,7 @@ body {
   max-width: 1000px;
   margin: 0 auto;
 }
+
 
 /* ===== Header dhe navigimi ===== */
 header {
@@ -82,4 +85,308 @@ nav a.active {
   padding: 10px 20px;
   text-decoration: none;
   border-radius: 8px;
+}
+
+
+/* ===== Search Bar ===== */
+.search-container {
+    display: flex;
+    width: 500px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.search-container input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    outline: none;
+}
+
+.search-container button {
+    padding: 12px 18px;
+    border: none;
+    color: black;
+    cursor: pointer;
+}
+
+
+/* ===================================
+   PROPERTY LISTING SLIDER
+=================================== */
+
+.slider-container {
+    width: 90%;
+    max-width: 1500px;
+    margin: 40px auto;
+    position: relative;
+}
+
+.slider-container h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.property-slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.property-slider::-webkit-scrollbar {
+    display: none;
+}
+
+.property-card {
+    flex: 0 0 calc((100% - 40px) / 3);
+    min-width: 280px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+
+/* ===== PROPERTY PHOTO SLIDER ===== */
+
+.image-container {
+    width: 100%;
+    height: 320px;
+    position: relative;
+    overflow: hidden;
+}
+
+.photo-slider {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.photo-slider img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.photo-slider img.active {
+    opacity: 1;
+}
+
+
+/* ===== PROPERTY TYPE ===== */
+
+.property-type {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: white;
+    padding: 8px 13px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+
+/* ===== FAVORITE BUTTON ===== */
+
+.favorite {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background-color: white;
+    font-size: 23px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.favorite.active {
+    color: red;
+}
+
+
+/* ===== PHOTO ARROWS ===== */
+
+.photo-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #222;
+    font-size: 16px;
+    cursor: pointer;
+    opacity: 0;
+    transition: 0.3s;
+    z-index: 2;
+}
+
+.image-container:hover .photo-btn {
+    opacity: 1;
+}
+
+.prev-photo {
+    left: 10px;
+}
+
+.next-photo {
+    right: 10px;
+}
+
+.photo-btn:hover {
+    background-color: #0f5c63;
+    color: white;
+}
+
+
+/* ===== PHOTO COUNTER ===== */
+
+.image-count {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background-color: rgba(0,0,0,0.65);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    z-index: 2;
+}
+
+
+/* ===== PROPERTY INFORMATION ===== */
+
+.property-info {
+    padding: 17px;
+}
+
+.price-row {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.price {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.price-per {
+    font-size: 15px;
+    color: #888;
+}
+
+.average {
+    display: inline-block;
+    background-color: #fff3e1;
+    color: #ae641d;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 7px 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.area {
+    font-size: 16px;
+    margin-bottom: 13px;
+}
+
+.location {
+    color: #888;
+    font-size: 16px;
+    margin-bottom: 17px;
+}
+
+
+/* ===== CARD FOOTER ===== */
+
+.card-footer {
+    border-top: 1px solid #eee;
+    padding-top: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #777;
+    font-size: 14px;
+    gap: 8px;
+}
+
+.agency {
+    color: #555;
+}
+
+
+/* ===================================
+   RESPONSIVE DESIGN
+=================================== */
+
+/* Tablet */
+@media (max-width: 900px) {
+
+    .property-card {
+        flex: 0 0 calc((100% - 20px) / 2);
+    }
+
+    .image-container {
+        height: 260px;
+    }
+
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    header .wrap {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .search-container {
+        width: 100%;
+    }
+
+    .property-card {
+        flex: 0 0 88%;
+    }
+
+    .image-container {
+        height: 240px;
+    }
+
+    .photo-btn {
+        opacity: 1;
+    }
+
+    .price {
+        font-size: 24px;
+    }
+
+    .slider-container h2 {
+        font-size: 22px;
+    }
+
 }
