@@ -44,10 +44,53 @@
                 me çmime të arsyeshme.
             </p>
 
-            <div class="search-container">
-                <input type="text" id="searchInput" placeholder="Search...">
-                <button onclick="searchFunction()">Kërko</button>
-            </div>
+            
+<section class="filter-section">
+    <form class="property-filter" id="property-filter">
+
+        <!-- Search input -->
+        <div class="filter-search">
+            <input
+                type="text"
+                id="search"
+                placeholder="Adresa, Qyteti, Përshkrimi..."
+            >
+        </div>
+
+        <!-- Type of transaction -->
+        <div class="filter-select">
+            <select id="transaction">
+                <option value="blerje">Blerje</option>
+                <option value="qira">Qira</option>
+            </select>
+        </div>
+
+        <!-- Property type -->
+        <div class="filter-select">
+            <select id="property-type">
+                <option value="banesa">Banesa</option>
+                <option value="shtepi">Shtëpi</option>
+                <option value="lokale">Lokale</option>
+            </select>
+        </div>
+
+        <!-- City -->
+        <div class="filter-select">
+            <select id="city">
+                <option value="prishtine">Prishtinë</option>
+                <option value="peje">Pejë</option>
+                <option value="prizren">Prizren</option>
+            </select>
+        </div>
+
+        <!-- Search button -->
+        <div class="filter-button">
+            <button type="submit">Kërko</button>
+        </div>
+
+    </form>
+</section>
+
 
         </div>
     </div>
@@ -185,7 +228,7 @@
 </section>
 
 
-
+<script src="/JS/index.js"></script>
 </body>
 </html>
 

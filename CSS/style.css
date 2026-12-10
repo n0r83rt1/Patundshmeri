@@ -390,3 +390,144 @@ nav a.active {
     }
 
 }
+
+/* ===== PROPERTY FILTER ===== */
+
+.filter-section {
+    background-color: #0f5c63;
+    padding: 25px 15px;
+}
+
+.property-filter {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.10);
+
+    min-height: 90px;
+}
+
+/* Search input - SMALLER */
+
+.filter-search {
+    flex: 1.8;
+    min-width: 0;
+    height: 90px;
+}
+
+.filter-search input {
+    width: 100%;
+    height: 100%;
+    padding: 0 20px;
+
+    border: none;
+    outline: none;
+
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Dropdowns */
+
+.filter-select {
+    flex: 1;
+    min-width: 0;
+    height: 90px;
+
+    border-left: 1px solid #ddd;
+}
+
+.filter-select select {
+    width: 100%;
+    height: 100%;
+    padding: 0 15px;
+
+    border: none;
+    outline: none;
+    background-color: white;
+
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    color: #111;
+
+    cursor: pointer;
+}
+
+/* Search button */
+
+.filter-button {
+    flex: 0 0 145px;
+    height: 90px;
+    padding: 0 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-left: 1px solid #ddd;
+}
+
+.filter-button button {
+    width: 100%;
+    background-color: #65a600;
+    color: white;
+
+    border: none;
+    border-radius: 35px;
+
+    padding: 17px 15px;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-button button:hover {
+    background-color: #4f8500;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 750px) {
+
+    .property-filter {
+        flex-direction: column;
+    }
+
+    .filter-search,
+    .filter-select,
+    .filter-button {
+        width: 100%;
+        height: 65px;
+        flex: none;
+        border-left: none;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .filter-search input {
+        padding: 0 20px;
+    }
+
+    .filter-select select {
+        padding: 0 20px;
+    }
+
+    .filter-button {
+        border-bottom: none;
+        padding: 10px;
+    }
+
+    .filter-button button {
+        width: 100%;
+        padding: 14px;
+    }
+}

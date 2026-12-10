@@ -276,3 +276,23 @@ footer .wrap {
         font-size: 13px;
     }
 }
+
+
+/* Mesazhet e gabimit */
+.error {
+    display: block;
+    color: #dc3545;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* Kufiri i kuq kur fusha ka gabim */
+.field input.invalid {
+    border-color: #dc3545;
+    background-color: #fff8f8;
+}
+
+/* Kufiri normal kur fusha është në rregull */
+.field input.valid {
+    border-color: #198754;
+}
