@@ -530,8 +530,8 @@ nav a.active {
         width: 100%;
         padding: 14px;
     }
+}
 
-    
 /* ===================================
    SECOND PROPERTY SLIDER
 =================================== */
@@ -622,4 +622,10 @@ nav a.active {
 
 }
 
-}
+/* Homepage footer and property links */
+footer{background:#222;color:#fff;padding:20px 0;margin-top:40px;text-align:center}
+footer .wrap{max-width:1200px;margin:0 auto;text-align:center}
+.property-card.clickable-property{cursor:pointer}
+.property-card.clickable-property:focus-visible{outline:3px solid #0f5c63;outline-offset:3px}
+.image-container{touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.photo-slider img{-webkit-user-drag:none}

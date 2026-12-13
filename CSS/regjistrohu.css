@@ -8,6 +8,9 @@
 }
 
 body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
   font-family: Arial, sans-serif;
   background-color: #f2f2f2;
   color: #222;
@@ -74,8 +77,11 @@ nav a.active {
 /* ===== Register section ===== */
 
 .register-section {
-    background-color: #f5f6f2;
-    min-height: 70vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 90vh;
     display: flex;
     align-items: center;
     justify-content: center;

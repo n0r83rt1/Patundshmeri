@@ -8,6 +8,9 @@
 }
 
 body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     font-family: Arial, sans-serif;
     background-color: #f2f2f2;
     color: #222;
@@ -93,8 +96,10 @@ h2 {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    min-height: 110vh;
-    padding: 225px 0;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
 }
 
 

@@ -37,59 +37,64 @@
 
         <!-- FILTRI (majtas) -->
         <aside class="filtri">
+            <h3 class="filtri-titulli">⌕ &nbsp; Filtro pronat</h3>
 
-            <h3 class="filtri-titulli">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0b2a4a" stroke-width="2" stroke-linecap="round">
-                    <line x1="4" y1="6" x2="20" y2="6"/>
-                    <line x1="4" y1="12" x2="20" y2="12"/>
-                    <line x1="4" y1="18" x2="20" y2="18"/>
-                    <circle cx="9" cy="6" r="2" fill="white"/>
-                    <circle cx="15" cy="12" r="2" fill="white"/>
-                    <circle cx="8" cy="18" r="2" fill="white"/>
-                </svg>
-                Filtro
-            </h3>
+            <label class="etiketa" for="filter-search">KËRKO</label>
+            <input id="filter-search" type="search" placeholder="Qyteti, adresa, prona...">
 
-            <p class="etiketa">SHTETI</p>
-            <div class="grupi">
-                <button type="button" class="opsion active">Të gjitha</button>
-                <button type="button" class="opsion">Kosovë</button>
-                <button type="button" class="opsion">Shqipëri</button>
-            </div>
-
-            <p class="etiketa">QYTETI</p>
-            <select>
-                <option>Të gjitha qytetet</option>
-                <option>Prishtinë</option>
-                <option>Prizren</option>
-                <option>Pejë</option>
+            <label class="etiketa" for="filter-country">SHTETI</label>
+            <select id="filter-country">
+                <option value="all">Të gjitha</option>
+                <option value="kosove">Kosovë</option>
+                <option value="shqiperi">Shqipëri</option>
             </select>
 
-            <p class="etiketa">LLOJI I SHPALLJES</p>
-            <div class="grupi">
-                <button type="button" class="opsion active">Të gjitha</button>
-                <button type="button" class="opsion">Shitje</button>
-                <button type="button" class="opsion">Qira</button>
-            </div>
-
-            <p class="etiketa">LLOJI I PRONËS</p>
-            <select>
-                <option>Të gjitha</option>
-                <option>Banesa</option>
-                <option>Shtëpi</option>
-                <option>Lokal</option>
+            <label class="etiketa" for="filter-city">QYTETI</label>
+            <select id="filter-city">
+                <option value="all">Të gjitha qytetet</option>
+                <option value="prishtine">Prishtinë</option>
+                <option value="prizren">Prizren</option>
+                <option value="peje">Pejë</option>
+                <option value="novoberde">Novobërdë</option>
+                <option value="brezovice">Brezovicë</option>
+                <option value="ferizaj">Ferizaj</option>
             </select>
 
+            <label class="etiketa" for="filter-transaction">LLOJI I SHPALLJES</label>
+            <select id="filter-transaction">
+                <option value="all">Blerje dhe qira</option>
+                <option value="blerje">Shitje</option>
+                <option value="qira">Qira</option>
+            </select>
+
+            <label class="etiketa" for="filter-type">LLOJI I PRONËS</label>
+            <select id="filter-type">
+                <option value="all">Të gjitha</option>
+                <option value="banesa">Banesa</option>
+                <option value="shtepi">Shtëpi</option>
+                <option value="lokale">Lokal</option>
+                <option value="toke">Tokë</option>
+            </select>
+
+            <label class="etiketa" for="filter-sort">RENDITJA</label>
+            <select id="filter-sort">
+                <option value="default">Parazgjedhur</option>
+                <option value="low">Çmimi: më i ulët</option>
+                <option value="high">Çmimi: më i lartë</option>
+            </select>
+
+            <button type="button" id="reset-filters" class="reset-filters">Pastro filtrat</button>
         </aside>
 
         <!-- PRONAT (djathtas) -->
         <div class="pronat-lista">
             <h2>LISTA E PRONAVE</h2>
+            <p id="results-count" class="results-count" aria-live="polite"></p>
 
             <div class="property-slider" id="propertySlider">
 
                 <!-- PRONA 1 -->
-                <div class="property-card">
+                <div class="property-card" data-property-id="toka-novoberde">
 
                     <div class="image-container">
                         <div class="photo-slider">
@@ -123,7 +128,7 @@
                 </div>
 
                 <!-- PRONA 2 -->
-                <div class="property-card">
+                <div class="property-card" data-property-id="banesa-prishtine">
 
                     <div class="image-container">
                         <div class="photo-slider">
@@ -156,7 +161,7 @@
 
                 </div>
                                 <!-- PRONA 3 -->
-                <div class="property-card">
+                <div class="property-card" data-property-id="shtepia-peje">
 
                     <div class="image-container">
                         <div class="photo-slider">
@@ -190,7 +195,7 @@
                 </div>
 
                 <!-- PRONA 4 -->
-                <div class="property-card">
+                <div class="property-card" data-property-id="lokali-prizren">
 
                     <div class="image-container">
                         <div class="photo-slider">
@@ -224,11 +229,13 @@
                 </div>
 
             </div>
+            <p id="no-results" class="no-results" hidden>Nuk u gjet asnjë pronë me këto kritere.</p>
         </div>
 
     </div>
 
-
-
+<footer><div class="wrap">© BN REAL ESTATE · Projekt Universitar</div></footer>
+<script src="../JS/properties.js"></script>
+<script src="../JS/site.js"></script>
 </body>
 </html>

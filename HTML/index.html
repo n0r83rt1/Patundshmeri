@@ -60,6 +60,7 @@
         <!-- Type of transaction -->
         <div class="filter-select">
             <select id="transaction">
+                <option value="all">Blerje / Qira</option>
                 <option value="blerje">Blerje</option>
                 <option value="qira">Qira</option>
             </select>
@@ -68,18 +69,24 @@
         <!-- Property type -->
         <div class="filter-select">
             <select id="property-type">
+                <option value="all">Të gjitha pronat</option>
                 <option value="banesa">Banesa</option>
                 <option value="shtepi">Shtëpi</option>
                 <option value="lokale">Lokale</option>
+                <option value="toke">Tokë</option>
             </select>
         </div>
 
         <!-- City -->
         <div class="filter-select">
             <select id="city">
+                <option value="all">Të gjitha qytetet</option>
                 <option value="prishtine">Prishtinë</option>
                 <option value="peje">Pejë</option>
                 <option value="prizren">Prizren</option>
+                <option value="novoberde">Novobërdë</option>
+                <option value="brezovice">Brezovicë</option>
+                <option value="ferizaj">Ferizaj</option>
             </select>
         </div>
 
@@ -105,7 +112,7 @@
     <div class="property-slider" id="propertySlider">
 
         <!-- PROPERTY 1 -->
-        <div class="property-card">
+        <div class="property-card" data-property-id="toka-novoberde">
 
             <div class="image-container">
 
@@ -145,7 +152,7 @@
 
 
         <!-- PROPERTY 2 -->
-        <div class="property-card">
+        <div class="property-card" data-property-id="banesa-prishtine">
 
             <div class="image-container">
 
@@ -185,7 +192,7 @@
 
 
         <!-- PROPERTY 3 -->
-        <div class="property-card">
+        <div class="property-card" data-property-id="shtepia-prishtine">
 
             <div class="image-container">
 
@@ -235,7 +242,7 @@
     <div class="property-slider" id="propertySlider2">
 
         <!-- PROPERTY 1 -->
-        <div class="property-card">
+        <div class="property-card" data-property-id="vila-brezovice">
 
             <div class="image-container">
 
@@ -275,7 +282,7 @@
 
 
         <!-- PROPERTY 2 -->
-        <div class="property-card">
+        <div class="property-card" data-property-id="shtepia-peje">
 
             <div class="image-container">
 
@@ -315,7 +322,7 @@
 
 
         <!-- PROPERTY 3 -->
-        <div class="property-card">
+        <div class="property-card" data-property-id="banesa-ferizaj">
 
             <div class="image-container">
 
@@ -356,10 +363,12 @@
     </div>
 
 </section>
-```
+<footer>
+    <div class="wrap">© BN REAL ESTATE · Projekt Universitar</div>
+</footer>
+<script src="../JS/properties.js"></script>
+<script src="../JS/site.js"></script>
 
-
-<script src="/JS/index.js"></script>
 </body>
 </html>
 
