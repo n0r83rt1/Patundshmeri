@@ -530,4 +530,96 @@ nav a.active {
         width: 100%;
         padding: 14px;
     }
+
+    
+/* ===================================
+   SECOND PROPERTY SLIDER
+=================================== */
+
+.slider-container-2 {
+    width: 90%;
+    max-width: 1500px;
+    margin: 60px auto;
+    position: relative;
+}
+
+/* Title */
+
+.slider-container-2 h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+/* Slider */
+
+.slider-container-2 .property-slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.slider-container-2 .property-slider::-webkit-scrollbar {
+    display: none;
+}
+
+/* Cards */
+
+.slider-container-2 .property-card {
+    flex: 0 0 calc((100% - 40px) / 3);
+    min-width: 280px;
+}
+
+/* Images */
+
+.slider-container-2 .image-container {
+    height: 320px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Property information */
+
+.slider-container-2 .property-info {
+    padding: 17px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+
+    .slider-container-2 .property-card {
+        flex: 0 0 calc((100% - 20px) / 2);
+    }
+
+    .slider-container-2 .image-container {
+        height: 260px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .slider-container-2 {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    .slider-container-2 h2 {
+        font-size: 22px;
+    }
+
+    .slider-container-2 .property-card {
+        flex: 0 0 88%;
+    }
+
+    .slider-container-2 .image-container {
+        height: 240px;
+    }
+
+}
+
 }
