@@ -99,7 +99,7 @@
                         </div>
 
                         <span class="property-type">NË SHITJE</span>
-                        <button type="button" class="favorite">♡</button>
+                        
 
                         <button type="button" class="photo-btn prev-photo">❮</button>
                         <button type="button" class="photo-btn next-photo">❯</button>
@@ -133,7 +133,7 @@
                         </div>
 
                         <span class="property-type">NË SHITJE</span>
-                        <button type="button" class="favorite">♡</button>
+                    
 
                         <button type="button" class="photo-btn prev-photo">❮</button>
                         <button type="button" class="photo-btn next-photo">❯</button>
@@ -166,7 +166,7 @@
                         </div>
 
                         <span class="property-type">NË SHITJE</span>
-                        <button type="button" class="favorite">♡</button>
+                        
 
                         <button type="button" class="photo-btn prev-photo">❮</button>
                         <button type="button" class="photo-btn next-photo">❯</button>
@@ -200,7 +200,7 @@
                         </div>
 
                         <span class="property-type">NË SHITJE</span>
-                        <button type="button" class="favorite">♡</button>
+                    
 
                         <button type="button" class="photo-btn prev-photo">❮</button>
                         <button type="button" class="photo-btn next-photo">❯</button>
@@ -228,41 +228,7 @@
 
     </div>
 
-    <script>
-        /* 1. Butonat e filtrit: ndërron butonin aktiv brenda çdo grupi */
-        document.querySelectorAll(".grupi").forEach(function (grupi) {
-            var butonat = grupi.querySelectorAll(".opsion");
-            butonat.forEach(function (buton) {
-                buton.addEventListener("click", function () {
-                    butonat.forEach(function (b) { b.classList.remove("active"); });
-                    buton.classList.add("active");
-                });
-            });
-        });
 
-        /* 2. Shigjetat e fotove dhe zemra në çdo kartë */
-        document.querySelectorAll(".property-card").forEach(function (karta) {
-            var fotot = karta.querySelectorAll(".photo-slider img");
-            var numruesi = karta.querySelector(".image-count");
-            var zemra = karta.querySelector(".favorite");
-            var i = 0;
-
-            function shfaq(n) {
-                fotot[i].classList.remove("active");
-                i = (n + fotot.length) % fotot.length;
-                fotot[i].classList.add("active");
-                numruesi.textContent = (i + 1) + " / " + fotot.length;
-            }
-
-            karta.querySelector(".next-photo").addEventListener("click", function () { shfaq(i + 1); });
-            karta.querySelector(".prev-photo").addEventListener("click", function () { shfaq(i - 1); });
-
-            zemra.addEventListener("click", function () {
-                zemra.classList.toggle("active");
-                zemra.textContent = zemra.classList.contains("active") ? "♥" : "♡";
-            });
-        });
-    </script>
 
 </body>
 </html>
